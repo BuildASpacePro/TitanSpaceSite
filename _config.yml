@@ -1,0 +1,5 @@
+# GitHub Pages builds this repo with Jekyll (legacy build, no .nojekyll file).
+# Jekyll skips folders that start with a dot, so /.well-known/ would never be
+# published. List it here so ai-plugin.json is served at /.well-known/.
+include:
+  - .well-known
