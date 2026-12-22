@@ -22,9 +22,11 @@ TitanSpaceSite/
 │   │   └── main.css          # Complete design system
 │   └── scripts/
 │       └── main.js            # Navigation, animations, interactions
-├── public/
-│   ├── images/                # Satellite imagery (to be added)
-│   └── videos/                # Background videos (to be added)
+├── .well-known/               # ai-plugin.json (published via _config.yml include)
+├── favicon.*, *.png           # Site icons, served from the root
+├── robots.txt, sitemap.xml    # Crawler files, served from the root
+├── site.webmanifest           # Web app manifest
+├── _config.yml               # Jekyll: lets GitHub Pages publish .well-known/
 ├── index.html                 # Landing page
 ├── mission.html               # Mission & vision
 ├── products.html              # Satellite platforms & services
@@ -132,3 +134,9 @@ The development server will start at `http://localhost:3000`
 ## License
 
 Copyright © 2026 Titan Space Ltd. All rights reserved.
+
+## Hosting note
+
+GitHub Pages serves this repo exactly as committed, with no Vite build. A file at
+`public/x` would be published at `/public/x`, not `/x`. Put static files where their
+URL says: icons and crawler files at the root, images under `assets/`.
